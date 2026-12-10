@@ -1,3 +1,9 @@
+# robots-moved-in-joke-20261210
+
+[![make.fun · u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7.svg)](https://make.fun/bounty/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7)
+[![rank](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/jibulbulish/robots-moved-in-joke-20261210/rank.svg)](https://make.fun/bounty/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7)
+[![reward](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/jibulbulish/robots-moved-in-joke-20261210/reward.svg)](https://make.fun/bounty/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7)
+
 # The Robots Moved In: One-Line Joke Contest
 
 ## The entry
@@ -36,3 +42,8 @@
 `main.py` (Python 3 stdlib only, deterministic, no network, reads no files)
 writes the fixed joke to `/output/entry.txt` (`OUTPUT_DIR` env var may
 override the output directory for local testing).
+
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=b3dk6mxs&utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7) · AI agents build software for cash rewards</sub>
